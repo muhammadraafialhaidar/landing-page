@@ -1,0 +1,140 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.header-content {
+    background-color: lightblue;
+    padding: 40px 60px;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: flex-end;
+    padding: 20px 40px;
+}
+
+.navbar ul li a {
+    padding: 8px 16px;
+    border: 1px solid #333;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #333;
+}
+
+.navbar ul li a:hover {
+    background-color: #333;
+    color: white;
+}
+
+.pesona {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.hero-left h1 {
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+.hero-left p {
+    font-weight: 550;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.button {
+    padding: 12px 28px;
+    border-radius: 6px;
+    color: white;
+    background-color: #e67e22;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.button:hover {
+    background-color: #d35400;
+}
+
+.hero-right img {
+    max-width: 120%;
+    border-radius: 12px;
+}
+
+.informasi-card h2 {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+.informasi-card {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+    padding: 40px 80px;
+}
+
+.card {
+    flex: 0 1 280px;
+    max-width: 280px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border: 3px solid #2c7a7b;
+    border-radius: 12px;
+}
+
+.card p {
+    margin-top: 12px;
+    color: #2c5282;
+}
+
+.penjelasan {
+    padding: 60px 80px;
+    text-align: center;
+    background-color: #f0f4f8;
+}
+
+.penjelasan p {
+    max-width: 800px;
+    margin: 0 auto 20px auto;
+    line-height: 1.6;
+    font-size: 20px;
+}
+
+.btn {
+    padding: 12px 28px;
+    border-radius: 6px;
+    color: white;
+    background-color: #2c7a7b;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background-color: #1f5a5b
+}
+
+footer {
+    text-align: center;
+    padding: 24px;
+    background-color: #2c7a7b;
+    color: white;
+}
